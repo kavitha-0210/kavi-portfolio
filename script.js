@@ -1,4 +1,3 @@
-﻿
 // MOBILE NAVIGATION
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
@@ -36,7 +35,7 @@ if (form) {
     submitButton.innerText = "Sending...";
 
     try {
-      const response = await fetch("http://localhost:5000/api/contact", {
+      const response = await fetch("https://kavi-portfolio-1.onrender.com/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
